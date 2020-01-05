@@ -6,6 +6,6 @@
 
 * [DSS启动常见问题]()
 
-* [DSS使用常见问题]()
+* [DSS使用常见问题](https://github.com/WeBankFinTech/DataSphereStudio/wiki/FAQ_for_Usage)
 
 * [DSS编译常见问题]()

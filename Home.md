@@ -8,12 +8,12 @@ With the connection, reusability, and simplification capabilities of Linkis, DSS
 
 Common Documents：
 
-- [Quick start DSS & Linkis]()
+- [DSS Quick start]()
 
 - [FAQ for Installation]()
 
 - [FAQ for Startup]()
 
-- [FAQ for Usage]()
+- [FAQ for Usage](https://github.com/WeBankFinTech/DataSphereStudio/wiki/FAQ_for_Usage)
 
 For more information, please browse the right navigation bar！
