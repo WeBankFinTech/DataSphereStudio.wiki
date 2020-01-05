@@ -1,6 +1,6 @@
 ## 快速安装使用
 
-* [快速安装使用DSS]()
+* [快速安装使用DSS](https://github.com/WeBankFinTech/DataSphereStudio/wiki/DSS_LINKIS_Quick_Install)
 
 * [DSS安装常见问题]()
 
@@ -10,7 +10,7 @@
 
 * [DSS编译常见问题]()
 
-## [用户手册]()
+## [用户手册](https://github.com/WeBankFinTech/DataSphereStudio/wiki/Introduction)
 
-* [登录]()
+* [DSS登录](https://github.com/WeBankFinTech/DataSphereStudio/wiki/Login)
 
