@@ -1,0 +1,84 @@
+# DSS使用常见问题列表
+
+### 1. 创建工程时报错
+
+```text
+get azkaban session is null，Incorrect login.username/password not found。
+```
+
+**解决办法：**
+
+需保证DSS与Azkaban的用户同步。如：DSS登录用户为hadoop，则需要同时在dss-server的token.properties
+和azkaban的azkaban-users.xml里面添加该用户
+
+在dss-server的token.properties添加用户
+
+```shell script
+sudo vi dss/dss-server/conf/token.properties
+```
+
+```properties
+hadoop=hadoop
+```
+
+在azkaban的azkaban-users.xml里面添加用户
+
+```shell script
+sudo vi azkaban/conf/token.xml
+```
+
+```xml
+<user username="hadoop" password="hadoop" />
+```
+
+Azkaban更多用户配置，请参照：https://azkaban.readthedocs.io/en/latest/userManager.html#xmlusermanager
+
+### 2. Failed to get database(获取数据库失败)
+
+前端提示如下错误：
+
+```text
+Failed to get database(获取数据库失败)
+Failed to get allDbs and tables(获取数据全部的库表信息失败)
+```
+
+**解决办法：**
+
+请查看linkis/linkis-metadata/logs下面的日志，一般会抛出如下异常：
+
+- Table 'hive.DB_PRIVS' doesn't exist
+
+您在一键安装时，配置的Hive元数据库信息错误，请去linkis/linkis-metadata/conf目录，修改以下参数：
+
+```properties
+
+  # 请将以下参数指定为Hive的元数据库，而不是Linkis的数据库
+  hive.meta.url=
+  hive.meta.user=
+  hive.meta.password=
+```
+
+### 3. 脚本编辑页面的右侧数据库刷不出来任何数据库
+
+**解决办法：**
+
+&nbsp;&nbsp;&nbsp;&nbsp;linkis-metadata严格遵守Hive授权，只有经过grant select授权的Hive库表，才可以被前端展示。
+
+这个功能依赖hive开启授权访问：
+hive.security.authorization.enabled=true; 
+可以参考：https://blog.csdn.net/yancychas/article/details/84202400
+
+&nbsp;&nbsp;&nbsp;&nbsp;如果不想开启可以修改：com/webank/wedatasphere/linkis/metadata/hive/dao/impl/HiveMetaDao.xml的sql去掉权限控制部分。
+
+### 4. 首次上传资源失败
+
+前端提示如下错误：
+
+```
+errorCode 50073, desc:提交上传资源任务失败
+```
+
+**解决办法：**
+
+这个是一个已经在0.9.2修复的问题，现在可以通过换包解决问题，jar包可以编译linkis-bml-server模块获取，或者
+通过云盘下载链接: https://pan.baidu.com/s/10QF7n0jvMQlTUyeVYnxLrw 提取码: j435
