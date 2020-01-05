@@ -10,6 +10,8 @@ Common Documents：
 
 - [DSS Quick start]()
 
+- [User Manual](https://github.com/WeBankFinTech/DataSphereStudio/wiki/introduction)
+
 - [FAQ for Installation]()
 
 - [FAQ for Startup]()
