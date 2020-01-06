@@ -39,7 +39,7 @@ wds.linkis.ldap.proxy.baseDN=dc=webank,dc=com
 
 接入您公司的SSO单点登录体系要复杂一些。
 
-首先，您需要打开SSO单点验证功能，请在linkis/linkis-gatewat/conf/linkis.properties指定如下参数：
+首先，您需要打开SSO单点验证功能，请在linkis/linkis-gateway/conf/linkis.properties指定如下参数：
 
 ```properties
     wds.linkis.gateway.conf.enable.sso=true
@@ -76,13 +76,13 @@ trait SSOInterceptor {
 }
 ```
 
-将您的SSO实现类，打成jar包，放入linkis/linkis-gateway/lib目。
+将您的SSO实现类，打成jar包，放入linkis/linkis-gateway/lib目录。
 
 Linkis提供了两种加载您SSO实现类的方式：
 
 - 将SSO实现类声明为spring bean，这种方式要求您只需在类名上面加上@Component注解即可。
 
-- 在linkis/linkis-gatewat/conf/linkis.properties指定如下参数：
+- 在linkis/linkis-gateway/conf/linkis.properties指定如下参数：
 
 ```properties
     #请指定为您的SSO实现类
@@ -99,7 +99,7 @@ Linkis提供了两种加载您SSO实现类的方式：
 
 第三方系统调用Linkis和DSS后台接口时，只需通过token模式即可直接跳过登录。
 
-在linkis/linkis-gatewat/conf/linkis.properties指定如下参数：
+在linkis/linkis-gateway/conf/linkis.properties指定如下参数：
 
 ```properties
     # 打开token模式
@@ -132,7 +132,7 @@ TOKEN_NAME指分配给第三方系统的tokenId，后面的value为可跳过登�
 
 该方式允许登录用户和实际使用DSS的用户不同，主要作用：控制用户登录时必须为实名用户，但是实际使用大数据平台时，是非实名用户。
 
-在linkis/linkis-gatewat/conf/linkis.properties指定如下参数：
+在linkis/linkis-gateway/conf/linkis.properties指定如下参数：
 
 ```properties
     # 打开代理模式
