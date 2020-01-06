@@ -33,7 +33,7 @@ wds.linkis.ldap.proxy.baseDN=dc=webank,dc=com
 
 重启linkis-gateway。
 
-同时，您还需为所有DSS用户（除部署用户以外），完善用户环境信息。点我进入[为用户完善环境信息]()
+同时，您还需为所有DSS用户（除部署用户以外），完善用户环境信息。点我进入[为用户完善环境信息](https://github.com/WeBankFinTech/DataSphereStudio/wiki/Login#%E4%BA%94%E4%B8%BA%E7%94%A8%E6%88%B7%E5%AE%8C%E5%96%84%E7%8E%AF%E5%A2%83%E4%BF%A1%E6%81%AF)
 
 ### 二、接入SSO单点登录
 
@@ -91,7 +91,7 @@ Linkis提供了两种加载您SSO实现类的方式：
 
 重启linkis-gateway，SSO单点登录即可生效。
 
-同时，您还需为所有DSS用户（除部署用户以外），完善用户环境信息。点我进入[为用户完善环境信息]()
+同时，您还需为所有DSS用户（除部署用户以外），完善用户环境信息。点我进入[为用户完善环境信息](https://github.com/WeBankFinTech/DataSphereStudio/wiki/Login#%E4%BA%94%E4%B8%BA%E7%94%A8%E6%88%B7%E5%AE%8C%E5%96%84%E7%8E%AF%E5%A2%83%E4%BF%A1%E6%81%AF)
 
 ### 三、token登录方式
 
