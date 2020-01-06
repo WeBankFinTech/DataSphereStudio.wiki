@@ -168,7 +168,6 @@ TOKEN_NAME指分配给第三方系统的tokenId，后面的value为可跳过登�
 ```shell script
     # 创建用户工作空间目录
     mkdir $WORKSPACE_USER_ROOT_PATH/${NEW_USER}
-    chown ${NEW_USER}:${NEW_USER} $WORKSPACE_USER_ROOT_PATH/${NEW_USER}
     chmod 750 $WORKSPACE_USER_ROOT_PATH/${NEW_USER}
 
     # 创建用户HDFS目录
