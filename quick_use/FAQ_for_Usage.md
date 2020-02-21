@@ -92,9 +92,9 @@ errorCode 50073, desc:提交上传资源任务失败
 IOException: java.io.IOException: Not supported
 	at org.apache.hadoop.fs.ChecksumFileSystem.append(ChecksumFileSystem.java:352) ~[hadoop-common-2.7.2.jar:?]
 ```
-您可以进入到linkis-bml的conf目录,检查linkis.properties</br>
-查看是否有hadoop.config.dir这个key</br>
-如果有的话，请查看是否配置正确，如果配置错误，请修改成正确的HADOOP_CONF_DIR目录</br>
-如果没有的话，请进行配置 hadoop.config.dir=${真实的hadoop conf目录}</br>
+您可以进入到linkis-bml的conf目录,检查linkis.properties<br>
+查看是否有hadoop.config.dir这个key<br>
+如果有的话，请查看是否配置正确，如果配置错误，请修改成正确的HADOOP_CONF_DIR目录<br>
+如果没有的话，请进行配置 hadoop.config.dir=${真实的hadoop conf目录}<br>
 
 
