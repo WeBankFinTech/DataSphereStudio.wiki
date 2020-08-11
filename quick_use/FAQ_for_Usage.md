@@ -99,12 +99,21 @@ IOException: java.io.IOException: Not supported
 
 ### 6. 使用邮件发送节点
 邮件发送节点支持SpringJavaMail的发送方式，需要完成以下步骤：
+
 1. 注册支持使用SMTP发送邮件的邮箱服务，并获取服务端口、用户名和密码等信息。
+
 2. 打开linkis-appjoint-entrance的conf目录下的linkis.properties文件。
+
 3. 添加以下配置项，具体的值根据实际情况进行填充：
+
 wds.dataworkis.appjoint.email.host={email_host}
+
 wds.dataworkis.appjoint.email.port={email_port}
+
 wds.dataworkis.appjoint.email.protocol=smtp
+
 wds.dataworkis.appjoint.email.username={username}
+
 wds.dataworkis.appjoint.email.password={password}
+
 4. 重启linkis-appjoint-entrance服务。
