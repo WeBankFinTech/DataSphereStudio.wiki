@@ -70,19 +70,6 @@ hive.security.authorization.enabled=true;
 
 &nbsp;&nbsp;&nbsp;&nbsp;如果不想开启可以修改：com/webank/wedatasphere/linkis/metadata/hive/dao/impl/HiveMetaDao.xml的sql去掉权限控制部分。
 
-### 4. 首次上传资源失败
-
-前端提示如下错误：
-
-```
-errorCode 50073, desc:提交上传资源任务失败
-```
-
-**解决办法：**
-
-这个是一个已经在0.9.2修复的问题，现在可以通过换包解决问题，jar包可以编译linkis-bml-server模块获取，或者
-通过云盘下载链接: https://pan.baidu.com/s/10QF7n0jvMQlTUyeVYnxLrw 提取码: j435
-
 
 
 
@@ -117,3 +104,13 @@ wds.dataworkis.appjoint.email.username={username}
 wds.dataworkis.appjoint.email.password={password}
 
 4. 重启linkis-appjoint-entrance服务。
+
+
+### 7. dss0.9.0新建工作流打开却为空的问题
+**解决办法：**
+这个问题是由于0.9.4的linkis的bml有一个缺陷，如果您遇到了这个问题，需要您换一下linkis-bmlserver-0.9.4.jar</br>
+正确的jar包地址是
+```
+链接: https://pan.baidu.com/s/14G8w1nk-TKX6gSQ8D85OFg 提取码: gw9w
+```
+请您下载之后，替换bml-server的jar包并重启，新建工作流就可以恢复</br>
