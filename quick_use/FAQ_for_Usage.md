@@ -114,3 +114,7 @@ wds.dataworkis.appjoint.email.password={password}
 链接: https://pan.baidu.com/s/14G8w1nk-TKX6gSQ8D85OFg 提取码: gw9w
 ```
 请您下载之后，替换bml-server的jar包并重启，新建工作流就可以恢复</br>
+
+### 8. 将Azkaban替换为schedulis后报：Login in error  Error username or password
+这个问题是因为0.9.0及以下的版本默认对接的是Azkaban，然后Azkaban和schedulis在登录的传参有区别导致，这个问题会在1.0的版本进行解决，支持默认对接AZ和schedulis，如果现在的版本需要将az替换为Schedulis需要将dss-azkaban-scheduler-appjoint jar 下载下来放入/dss-appjoints/schedulis/lib/ 并重启dss server
+链接: https://pan.baidu.com/s/1VTMXaDBz1OivJr4aoNhJjw 提取码: nk3c</br>
