@@ -118,3 +118,6 @@ wds.dataworkis.appjoint.email.password={password}
 ### 8. 将Azkaban替换为schedulis后报：Login in error  Error username or password
 这个问题是因为0.9.0及以下的版本默认对接的是Azkaban，然后Azkaban和schedulis在登录的传参有区别导致，这个问题会在1.0的版本进行解决，支持默认对接AZ和schedulis，如果现在的版本需要将az替换为Schedulis需要将dss-azkaban-scheduler-appjoint jar 下载下来放入/dss-appjoints/schedulis/lib/ 并重启dss server
 链接: https://pan.baidu.com/s/1VTMXaDBz1OivJr4aoNhJjw 提取码: nk3c</br>
+
+### 8. Azkaban运行Linkis Job失败，异常：`Could not initalize class com.webnk.wedatasphere.linkis.httclient.dws.DWSHttpClient$`
+这个是因为linkis的az的JobType中的Jackson搞过az中的版本导致，需要将az和linkis-jobType中同名的jackason替换下，将linkis-jobType替换下az的，替换完后重启AZ即可。</br>
