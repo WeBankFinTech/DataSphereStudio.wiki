@@ -120,4 +120,4 @@ wds.dataworkis.appjoint.email.password={password}
 链接: https://pan.baidu.com/s/1VTMXaDBz1OivJr4aoNhJjw 提取码: nk3c</br>
 
 ### 9. Azkaban运行Linkis Job失败，异常：`Could not initalize class com.webnk.wedatasphere.linkis.httclient.dws.DWSHttpClient$`
-这个是因为linkis的az的JobType中的Jackson搞过az中的版本导致，需要将az和linkis-jobType中同名的jackason替换下，将linkis-jobType替换下az的，替换完后重启AZ即可。</br>
+这个是因为linkis的az的JobType中的Jackson高过az中的版本导致，需要将az和linkis-jobType中同名的jackason替换下，将linkis-jobType替换下az的，替换完后重启AZ即可。</br>
