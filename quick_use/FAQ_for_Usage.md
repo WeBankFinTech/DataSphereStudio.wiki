@@ -85,13 +85,14 @@ IOException: java.io.IOException: Not supported
 如果没有的话，请进行配置 hadoop.config.dir=${真实的hadoop conf目录}<br>
 
 ### 6. 使用邮件发送节点
+
 邮件发送节点支持SpringJavaMail的发送方式，需要完成以下步骤：
 
-1. 注册支持使用SMTP发送邮件的邮箱服务，并获取服务端口、用户名和密码等信息。
+注册支持使用SMTP发送邮件的邮箱服务，并获取服务端口、用户名和密码等信息。
 
-2. 打开linkis-appjoint-entrance的conf目录下的linkis.properties文件。
+打开linkis-appjoint-entrance的conf目录下的linkis.properties文件。
 
-3. 添加以下配置项，具体的值根据实际情况进行填充：
+添加以下配置项，具体的值根据实际情况进行填充：
 
 wds.dataworkis.appjoint.email.host={email_host}
 
@@ -103,7 +104,18 @@ wds.dataworkis.appjoint.email.username={username}
 
 wds.dataworkis.appjoint.email.password={password}
 
-4. 重启linkis-appjoint-entrance服务。
+wds.dataworkis.appjoint.email.from.default={email_address}
+
+重启linkis-appjoint-entrance服务。
+
+注意：如果使用的是126邮箱服务，需要将以下配置修改为false：
+wds.dataworkis.appjoint.email.smtp.starttls.enable=false
+wds.dataworkis.appjoint.email.smtp.starttls.required=false
+
+
+另外，请检查是否已经编译sendemail的appjoint包进行部署：
+1. 在DSS安装目录下，进入dss-appjoints，检查是否有sendemail目录
+2. 如果没有，可以在以下链接获取安装包后，解压部署：链接: https://pan.baidu.com/s/1QlJT8JCZnzRvxsVktgcCpA 提取码: qwgb
 
 
 ### 7. dss0.9.0新建工作流打开却为空的问题
