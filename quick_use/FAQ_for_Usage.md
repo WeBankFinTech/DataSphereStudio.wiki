@@ -133,3 +133,7 @@ wds.dataworkis.appjoint.email.smtp.starttls.required=false
 
 ### 9. Azkaban运行Linkis Job失败，异常：`Could not initalize class com.webnk.wedatasphere.linkis.httclient.dws.DWSHttpClient$`
 这个是因为linkis的az的JobType中的Jackson高过az中的版本导致，需要将az和linkis-jobType中同名的jackason替换下，将linkis-jobType替换下az的，替换完后重启AZ即可。</br>
+
+### 请问 DDS里工作流拖拽了一个qualitis控件，点开以后数据源那是空的是什么原因呢？DSS一键安装环境，qualitis_config_cluster_info 这个表没有数据，qualitis无法正常使用，应该写入什么样的数据啊？
+
+
